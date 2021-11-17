@@ -68,7 +68,7 @@ The following describes how the material inputs correspond to the settings in Pr
 
 * Click on the `Base Color` dot and add an `Image Texture`
 * Click `Open` and select the image to use
-* Either leave `Emission` as a black color or add an image if an `Emission Texture` will be used in Previewer.
+* Either leave `Emission` as a black color or add an image if an `Emission Texture` will be used in Previewer
 
 ### Color Texture with Affected by Light disabled
 
@@ -97,7 +97,7 @@ The following describes how the material inputs correspond to the settings in Pr
 When adding an `Image Texture` for the `Alpha` input, the shader will be set to use the alpha channel of the image.  To use the color channels instead, the connection will need to be adjusted.
 
 * Select the `Shading` tab
-* Drag from the `Color` dot to the `Alpha` dot.
+* Drag from the `Color` dot to the `Alpha` dot
 
 [[/images/material-3.png]]
 
