@@ -64,13 +64,13 @@ The following describes how the material inputs correspond to the settings in Pr
 
 [[/images/material-2.png]]
 
-### Color Texture with Affected by Light enabled
+### Color texture with Affected by Light enabled
 
 * Click on the `Base Color` dot and add an `Image Texture`
 * Click `Open` and select the image to use
-* Either leave `Emission` as a black color or add an image if an `Emission Texture` will be used in Previewer
+* Either leave `Emission` as a black color or add an image if an emission texture will be used in Previewer
 
-### Color Texture with Affected by Light disabled
+### Color texture with Affected by Light disabled
 
 * Set the `Base Color` to black
 * Click on the `Emission` dot and add an `Image Texture`
@@ -101,7 +101,12 @@ When adding an `Image Texture` for the `Alpha` input, the shader will be set to 
 
 [[/images/material-3.png]]
 
+### Limitations
+
+The exporter currently doesn't support Lighting, Detail, Gloss, and Normal textures.
+
 ## Smoothing
+
 ## Export
 
 `Statistics` is a useful item to enable prior to exporting to help understand how the asset compares to the budget of a submission type.
