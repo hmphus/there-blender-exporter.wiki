@@ -26,6 +26,10 @@ There are many videos on YouTube for learning [how to use Blender](https://www.y
 
 The following are highlights specific to designing with Blender for There.
 
+## Templates
+
+Download the [There Builder Templates](https://www.hmph.us/there/downloads/templates/) as a starting point for designing.
+
 ## Scene Graph
 
 As with other tools, the scene graph should follow the structure described in the template for the target submission type.
