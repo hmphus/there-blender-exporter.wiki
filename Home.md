@@ -8,6 +8,16 @@ Although Previewer does support importing [COLLADA](https://www.khronos.org/coll
 The goal of this project is to provide an alternative exporter for [Blender](https://www.blender.org/), which is a free and open source 3D creation tool with active development and support.
 
 # Installation
+To install the exporter...
+
+* [Download the latest release](https://github.com/hmphus/there-edge/releases/latest)
+* Select the menu `Edit > Preferences...`
+* Click the `Install...` button
+* Select the downloaded archive and click `Install Add-on`
+* Check to enable `Import-Export: There Model format`
+
+[[/images/install-1.png]]
+
 # Design
 ## Node Structure
 ## Custom Properties
