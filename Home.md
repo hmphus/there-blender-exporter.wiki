@@ -1,5 +1,5 @@
 # Background
-There's builder kit currently comes with exporters for [Gmax](https://en.wikipedia.org/wiki/Gmax) 1.2 and [3ds Max](https://en.wikipedia.org/wiki/Autodesk_3ds_Max) 5, 8, 9, and 2009.
+[There](https://www.there.com/)'s builder kit currently comes with exporters for [Gmax](https://en.wikipedia.org/wiki/Gmax) 1.2 and [3ds Max](https://en.wikipedia.org/wiki/Autodesk_3ds_Max) 5, 8, 9, and 2009.
 
 Gmax was [discontinued by Autodesk](https://knowledge.autodesk.com/support/3ds-max/troubleshooting/caas/sfdcarticles/sfdcarticles/How-to-authorize-the-discontinued-Autodesk-GMax-program-to-open-legacy-files.html) back in 2005.  Although [TurboSquid](https://www.turbosquid.com/) continued to provide the download and registration codes for many years, [TurboSquid removed the download and registration page](https://support.turbosquid.com/hc/en-us/articles/230095687-I-haven-t-received-a-Gmax-registration-code) in July of 2021 at the request of Autodesk.
 
@@ -19,7 +19,27 @@ To install the exporter...
 [[/images/install-1.png]]
 
 # Design
-## Node Structure
+There are many videos on [YouTube for learning Blender](https://www.youtube.com/c/BlenderFoundation).  The following highlights details specific to [designing with Blender for There](https://www.youtube.com/playlist?list=PLx5tEe_GBaLiZw9lIj8oolVIMsqtfT8cR).
+
+## Scene Graph
+As with other tools, the scene graph should follow the structure described in the template for the target submission type.
+
+Blender requires unique names for objects and will append numbers to duplicate names.  These will be ignored on export.  For example, "Hull.002" will be exported as "Hull".
+
+[[/images/graph-1.png]]
+
+Only `Empty` and `Mesh` objects will be exported.  To assist with designing, `Light` and `Camera` objects can be added without affecting the exported model.
+
+`Empty > Plain Axes` is used for nodes that do not have a mesh, such as a seating location.
+
+[[/images/empty-1.png]]
+
+The `Transform` provides the `Location` and `Rotation` of the object.  For animated objects, such as vehicle parts, this is the pivot point for rotation.  In some cases, an object's pivot point is not in the center of the mesh.  The `Delta Transform` can be used to transform beyond the pivot point.
+
+The `Scale` should always be 1.  To apply a different scale to an object, select it and use the menu `Object > Apply > Scale`.  This will reset it to 1 while keeping the same size.
+
+[[/images/transform-1.png]]
+
 ## Custom Properties
 ## Materials
 ### Color
