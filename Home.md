@@ -48,16 +48,60 @@ The `Scale` should always be 1.  To apply a different scale to an object, select
 
 ## Custom Properties
 
-The root node contains the LOD distances in the `Custom Properties` panel.
+The root node contains the LOD distances in the `Custom Properties` section.
 
 [[/images/properties-1.png]]
 
 ## Materials
-### Color
-### Opacity
-### Cutout
-### Two Sided
-## Smoothing Groups
+
+Materials are configured using the default [Principled BSDF](https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html) shader.
+
+To view materials, be sure `Material Preview` is selected `Viewport Shading`.  `Rendered` can also be used if a light has been added.
+
+[[/images/material-1.png]]
+
+The following describes how the material inputs correspond to the settings in Previewer.
+
+[[/images/material-2.png]]
+
+### Color Texture with Affected by Light enabled
+
+* Click on the `Base Color` dot and add an `Image Texture`
+* Click `Open` and select the image to use
+* Either leave `Emission` as a black color or add an image if an `Emission Texture` will be used in Previewer.
+
+### Color Texture with Affected by Light disabled
+
+* Set the `Base Color` to black
+* Click on the `Emission` dot and add an `Image Texture`
+* Click `Open` and select the image to use
+
+### Opacity texture
+
+* Click on the `Alpha` dot and add an `Image Texture`
+* Click `Open` and select the image to use (see note below about using the color channel of an image)
+* Under the `Settings` section, select `Alpha Blend` as the `Blend Mode`
+
+### Cutout texture
+
+* Click on the `Alpha` dot and add an `Image Texture`
+* Click `Open` and select the image to use (see note below about using the color channel of an image)
+* Under the `Settings` section, select `Alpha Clip` as the `Blend Mode`
+
+### Two Sided attribute
+
+* Under the `Settings` section, check `Backface Culling` for single sided and uncheck for two sided (opposite of the checkbox in Previewer)
+
+### Using the color channel of an image
+
+When adding an `Image Texture` for the `Alpha` input, the shader will be set to use the alpha channel of the image.  To use the color channels instead, the connection will need to be adjusted.
+
+* Select the `Shading` tab
+* Drag from the `Color` dot to the `Alpha` dot.
+
+[[/images/material-3.png]]
+
+## Smoothing
 ## Export
 
 `Statistics` is a useful item to enable prior to exporting to help understand how the asset compares to the budget of a submission type.
