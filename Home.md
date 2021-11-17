@@ -22,7 +22,9 @@ To install the exporter...
 
 # Design
 
-There are many videos on [YouTube for learning Blender](https://www.youtube.com/c/BlenderFoundation).  The following highlights details specific to [designing with Blender for There](https://www.youtube.com/playlist?list=PLx5tEe_GBaLiZw9lIj8oolVIMsqtfT8cR).
+There are many videos on YouTube for learning [how to use Blender](https://www.youtube.com/c/BlenderFoundation) and [how to design for There](https://www.youtube.com/playlist?list=PLx5tEe_GBaLiZw9lIj8oolVIMsqtfT8cR).
+
+The following are highlights specific to designing with Blender for There.
 
 ## Scene Graph
 
@@ -56,5 +58,14 @@ The root node contains the LOD distances in the `Custom Properties` panel.
 ### Cutout
 ### Two Sided
 ## Smoothing Groups
-## Review
 ## Export
+
+`Statistics` is a useful item to enable prior to exporting to help understand how the asset compares to the budget of a submission type.
+
+[[/images/export-1.png]]
+
+The model can be exported using the menu `File > Export > There Model (.model)`.
+
+Any errors or warnings are displayed at the bottom of the window.  Use `Window > Toggle System Console` for additional details.
+
+[[/images/export-2.png]]
