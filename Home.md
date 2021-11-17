@@ -12,7 +12,7 @@ The goal of this project is to provide an alternative exporter for [Blender](htt
 
 To install the exporter...
 
-* [Download the latest release](https://github.com/hmphus/there-edge/releases/latest)
+* [Download the latest release](https://github.com/hmphus/there-blender-exporter/releases/latest)
 * From Blender, select the menu `Edit > Preferences...`
 * Click the `Install...` button
 * Select the downloaded archive and click `Install Add-on`
