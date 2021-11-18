@@ -28,7 +28,7 @@ The following are highlights specific to designing with Blender for There.  It w
 
 ## Templates
 
-Download the updated [There Builder Templates](https://www.hmph.us/there/downloads/templates/) as a starting point for designing.
+As a starting point for designing, download the updated [There Builder Templates](https://www.hmph.us/there/downloads/templates/) which contain files in Blender's native format.
 
 ## Scene Graph
 
