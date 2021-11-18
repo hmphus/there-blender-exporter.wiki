@@ -24,11 +24,11 @@ To install the exporter...
 
 There are many videos on YouTube for learning [how to use Blender](https://www.youtube.com/c/BlenderFoundation) and [how to design for There](https://www.youtube.com/playlist?list=PLx5tEe_GBaLiZw9lIj8oolVIMsqtfT8cR).
 
-The following are highlights specific to designing with Blender for There.
+The following are highlights specific to designing with Blender for There.  It was written using Blender 2.93.5.
 
 ## Templates
 
-Download the [There Builder Templates](https://www.hmph.us/there/downloads/templates/) as a starting point for designing.
+Download the updated [There Builder Templates](https://www.hmph.us/there/downloads/templates/) as a starting point for designing.
 
 ## Scene Graph
 
@@ -110,6 +110,22 @@ When adding an `Image Texture` for the `Alpha` input, the shader will be set to 
 The exporter currently doesn't support Lighting, Detail, Gloss, and Normal textures.
 
 ## Smoothing
+
+Gmax and 3ds Max use Smoothing Groups to define different regions of smoothness.
+
+Blender uses a different approach.  With `Auto Smooth` enabled in the `Normals` section, faces can be shaded smoothly.
+
+[[/images/normals-2.png]]
+
+`Edit Mode` can be used to adjust the smooth regions by selecting edges and using the menus `Edge > Mark Sharp` or `Edge > Clear Sharp`.  The sharp edges will appear light blue.
+
+[[/images/normals-3.png]]
+
+The `Normals` visualization tool in `Viewport Overlays` can assist with adjusting the shading.
+
+[[/images/normals-1.png]]
+
+[Blender's documentation](https://docs.blender.org/manual/en/2.80/modeling/meshes/editing/normals.html) contains more information about this subject, as there are many methods for shading an object.
 
 ## Export
 
