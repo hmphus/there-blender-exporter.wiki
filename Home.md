@@ -44,9 +44,9 @@ Only `Empty` and `Mesh` objects will be exported.  To assist with designing, `Li
 
 [[/images/empty-1.png]]
 
-The `Transform` provides the `Location` and `Rotation` of the object.  For animated objects, such as vehicle parts, this is the pivot point for rotation.  In some cases, an object's pivot point is not in the center of the mesh.  The `Delta Transform` can be used to transform beyond the pivot point.
+The `Transform` provides the `Location` and `Rotation` of the object.  For animated objects, such as vehicle parts, this is the pivot point for rotation.  
 
-The `Scale` should always be 1.  To apply a different scale to an object, select it and use the menu `Object > Apply > Scale`.  This will reset it to 1 while keeping the same size.
+For the root object, the `Location` and `Rotation` are ignored while the `Scale` should remain as 1.
 
 [[/images/transform-1.png]]
 
