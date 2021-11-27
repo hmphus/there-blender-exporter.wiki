@@ -69,20 +69,22 @@ The following describes how the material inputs correspond to the settings in Pr
 * Click on the `Base Color` dot and add an `Image Texture`
 * Click `Open` and select the image to use
 * Either leave `Emission` as a black color or add an image if an emission texture will be used in Previewer
+* If this texture has alpha, see the information below about configuring a draw mode.
 
 ### Color texture with Affected by Light disabled
 
 * Set the `Base Color` to black
 * Click on the `Emission` dot and add an `Image Texture`
 * Click `Open` and select the image to use
+* If this texture has alpha, see the information below about configuring a draw mode.
 
-### Opacity texture
+### Opacity texture (separate)
 
 * Click on the `Alpha` dot and add an `Image Texture`
 * Click `Open` and select the image to use (see note below about using the color channel of an image)
 * Under the `Settings` section, select `Alpha Blend` as the `Blend Mode`
 
-### Cutout texture
+### Cutout texture (separate)
 
 * Click on the `Alpha` dot and add an `Image Texture`
 * Click `Open` and select the image to use (see note below about using the color channel of an image)
@@ -100,12 +102,22 @@ A detail texture requires a [Mix Shader](https://docs.blender.org/manual/en/late
 
 ### Using the color channel of an image
 
-When adding an `Image Texture` for the `Alpha` input, the shader will be set to use the alpha channel of the image.  To use the color channels instead, the connection will need to be adjusted.
+When a separate `Image Texture` is added for the `Alpha` input, the shader will be set to use the alpha channel of the image.  To use the color channels instead, the connection will need to be adjusted.
 
 * Select the `Shading` tab
 * Drag from the `Color` dot to the `Alpha` dot
 
 [[/images/material-3.png]]
+
+### Configuring a draw mode
+
+If a draw mode will be used, the `Alpha` input should be configured to use the same texture as either the `Base Color` or `Emission` inputs (depending on if the material is affected by light).
+
+Under the `Settings` section, select the correct `Blend Mode`.  Use `Alpha Blend` for blended or `Alpha Clip` for chromakey.
+
+When also saving a .preview file, the draw mode will be set appropriately.  The setting should be adjusted in Previewer if a different draw mode is desired (filter or additive).
+
+[[/images/material-6.png]]
 
 ### Adding a second UV
 
