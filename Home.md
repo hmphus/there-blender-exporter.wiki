@@ -44,11 +44,7 @@ Only `Empty` and `Mesh` objects will be exported.  To assist with designing, `Li
 
 [[/images/empty-1.png]]
 
-The `Transform` provides the `Location` and `Rotation` of the object.  For animated objects, such as vehicle parts, this is the pivot point for rotation.  
-
-For the root object, the `Location` and `Rotation` are ignored while the `Scale` should remain as 1.
-
-[[/images/transform-1.png]]
+For the root object, the `Location` and `Rotation` are ignored while the `Scale` should remain as 1.000.
 
 ## Custom Properties
 
@@ -92,6 +88,12 @@ The following describes how the material inputs correspond to the settings in Pr
 * Click `Open` and select the image to use (see note below about using the color channel of an image)
 * Under the `Settings` section, select `Alpha Clip` as the `Blend Mode`
 
+### Detail texture
+
+A detail texture requires a [Mix Shader](https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/mix.html) configured with two shaders and two UVs (see note below about adding a second UV).  This can be configured using the [Shader Editor](https://docs.blender.org/manual/en/latest/editors/shader_editor.html).
+
+[[/images/material-5.png]]
+
 ### Two Sided attribute
 
 * Under the `Settings` section, check `Backface Culling` for single sided and uncheck for two sided (opposite of the checkbox in Previewer)
@@ -105,9 +107,15 @@ When adding an `Image Texture` for the `Alpha` input, the shader will be set to 
 
 [[/images/material-3.png]]
 
+### Adding a second UV
+
+A second UV can be added from the `UV Maps` section of the `Object Data Properties`.  This is only used for detail or lighting textures.
+
+[[/images/material-4.png]]
+
 ### Limitations
 
-The exporter currently doesn't support Lighting, Detail, Gloss, and Normal textures.
+The exporter currently doesn't support Lighting, Gloss, and Normal textures.
 
 ## Smoothing
 
