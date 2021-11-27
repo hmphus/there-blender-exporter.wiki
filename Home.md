@@ -155,6 +155,8 @@ The `Normals` visualization tool in `Viewport Overlays` can assist with adjustin
 
 The model can be exported using the menu `File > Export > There Model (.model)`.
 
+In addition, an optional Previewer Settings file (.preview) can be saved with the material configuration.  Note that Previewer may require a refresh (F5) when loading this file to view the correct settings.
+
 Any errors or warnings are displayed at the bottom of the window.  Use `Window > Toggle System Console` for additional details.
 
 [[/images/export-2.png]]
