@@ -70,13 +70,13 @@ Many settings can be set from the `Material Properties` panel, but the `Shader` 
 
 The simplest configuration is using an `Image Texture` for the `Color` input.  This will be shaded using the world lighting.
 
-[![Image](../images/shader-1.png)](../images/shader-1.png)
+[![Image](/images/shader-1.png)](/images/shader-1.png)
 
 ### Color texture with Affected by Light disabled
 
 To give the appearance of an illuminated object, connect an `Image Texture` to the `Emission` input.
 
-[![Image](../images/shader-2.png)](../images/shader-2.png)
+[![Image](/images/shader-2.png)](/images/shader-2.png)
 
 ### Color texture with Blended draw mode
 
@@ -84,7 +84,7 @@ To achieve a blended draw mode in There, the `Image Texture` that is connected t
 
 In addition, select `Alpha Blend` as the `Blend Mode` in the `Settings` panel.
 
-[![Image](../images/shader-3.png)](../images/shader-3.png)
+[![Image](/images/shader-3.png)](/images/shader-3.png)
 
 ### Color texture with ChromaKey draw mode
 
@@ -92,45 +92,45 @@ To achieve a chromakey draw mode in There, the `Image Texture` that is connected
 
 In addition, select `Alpha Clip` as the `Blend Mode` in the `Settings` panel.
 
-[![Image](../images/shader-4.png)](../images/shader-4.png)
+[![Image](/images/shader-4.png)](/images/shader-4.png)
 
 ### Opacity texture (separate)
 
 A separate `Image Texture` with the `Color` output connected to the `Alpha` input can be used as an opacity by selecting `Alpha Blend` as the `Blend Mode`.
 
-[![Image](../images/shader-5.png)](../images/shader-5.png)
+[![Image](/images/shader-5.png)](/images/shader-5.png)
 
 ### Cutout texture (separate)
 
 A separate `Image Texture` with the `Color` output connected to the `Alpha` input can be used as a cutout by selecting `Alpha Clip` as the `Blend Mode`.
 
-[![Image](../images/shader-6.png)](../images/shader-6.png)
+[![Image](/images/shader-6.png)](/images/shader-6.png)
 
 ### Emission texture
 
 A per-pixel emissive effect can be configured by connecting an additional `Image Texture` to the `Emission` input.
 
-[![Image](../images/shader-7.png)](../images/shader-7.png)
+[![Image](/images/shader-7.png)](/images/shader-7.png)
 
 ### Detail texture
 
 An `Image Texture` connected to both the `Detail Color` and `Detail Alpha` inputs will overlay the `Color` image.  It should be configured with a `UV Map` set to a second UV channel (see the "Adding a second UV" section below).
 
-[![Image](../images/shader-8.png)](../images/shader-8.png)
+[![Image](/images/shader-8.png)](/images/shader-8.png)
 
 ### Lighting texture
 
 An `Image Texture` connected to the `Lighting` input will apply baked lighting to the `Emission` image.  It should be configured with a `UV Map` set to a second UV channel (see the "Adding a second UV" section below).
 
-[![Image](../images/shader-9.png)](../images/shader-9.png)
+[![Image](/images/shader-9.png)](/images/shader-9.png)
 
 ### Normal texture
 
-[![Image](../images/shader-10.png)](../images/shader-10.png)
+[![Image](/images/shader-10.png)](/images/shader-10.png)
 
 ### Gloss texture
 
-[![Image](../images/shader-11.png)](../images/shader-11.png)
+[![Image](/images/shader-11.png)](/images/shader-11.png)
 
 ### Two Sided attribute
 
