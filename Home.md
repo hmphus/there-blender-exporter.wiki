@@ -126,6 +126,12 @@ An `Image Texture` connected to the `Lighting` input will apply baked lighting t
 
 ### Normal texture
 
+An `Image Texture` connected to the `Normal` input can be used to [fake bumps and dents](https://en.wikipedia.org/wiki/Normal_mapping) on the surface of an object without requiring additional vertices.
+
+Tools such as [GIMP](https://docs.gimp.org/2.10/en/gimp-filter-normal-map.html), [CrazyBump](http://www.crazybump.com/), and [AwesomeBump](https://github.com/kmkolasinski/AwesomeBump) can be used to create the normal images.
+
+When using a normal image, the exporter will also include tangents and bitangents in the mesh.
+
 [![Image](/hmphus/there-blender-exporter/wiki/images/shader-10.png)](/hmphus/there-blender-exporter/wiki/images/shader-10.png)
 
 ### Gloss texture
