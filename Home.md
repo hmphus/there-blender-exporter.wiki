@@ -54,80 +54,71 @@ The root node contains the LOD distances in the `Custom Properties` section.
 
 ## Materials
 
-Materials are configured using the default [Principled BSDF](https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html) shader.
+Materials are configured using the `There BSDF` shader, which is bundled with this project and was designed to correspond to There's material system.
 
-To view materials, be sure `Material Preview` is selected `Viewport Shading`.  `Rendered` can also be used if a light has been added.
+Although the default [Principled BSDF](https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html) shader can also be used, some configurations may be more complicated or miss features.
+
+To view materials, be sure the `Viewport Shading` is set to `Material Preview` or `Rendered`.
 
 [[/images/material-1.png]]
 
-The following describes how the material inputs correspond to the settings in Previewer.
+The following describes how the material inputs correspond to the settings in Previewer using the `There BSDF` shader.
 
-[[/images/material-2.png]]
+Many settings can be set from the `Material Properties` panel, but the `Shader` tab is more comprehensive and provides the best experience.  It is worth the time to learn both.
 
 ### Color texture with Affected by Light enabled
 
-* Click on the `Base Color` dot and add an `Image Texture`
-* Click `Open` and select the image to use
-* Either leave `Emission` as a black color or add an image if an emission texture will be used in Previewer
-* If this texture has alpha, see the information below about configuring a draw mode.
+[[/images/shader-1.png]]
 
 ### Color texture with Affected by Light disabled
 
-* Set the `Base Color` to black
-* Click on the `Emission` dot and add an `Image Texture`
-* Click `Open` and select the image to use
-* If this texture has alpha, see the information below about configuring a draw mode.
+[[/images/shader-2.png]]
+
+### Color texture with Blended draw mode
+
+[[/images/shader-3.png]]
+
+### Color texture with ChromaKey draw mode
+
+[[/images/shader-4.png]]
 
 ### Opacity texture (separate)
 
-* Click on the `Alpha` dot and add an `Image Texture`
-* Click `Open` and select the image to use (see note below about using the color channel of an image)
-* Under the `Settings` section, select `Alpha Blend` as the `Blend Mode`
+[[/images/shader-5.png]]
 
 ### Cutout texture (separate)
 
-* Click on the `Alpha` dot and add an `Image Texture`
-* Click `Open` and select the image to use (see note below about using the color channel of an image)
-* Under the `Settings` section, select `Alpha Clip` as the `Blend Mode`
+[[/images/shader-6.png]]
+
+### Emission texture
+
+[[/images/shader-7.png]]
 
 ### Detail texture
 
-A detail texture requires a [Mix Shader](https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/mix.html) configured with two shaders and two UVs (see note below about adding a second UV).  This can be configured using the [Shader Editor](https://docs.blender.org/manual/en/latest/editors/shader_editor.html).
+[[/images/shader-8.png]]
 
-[[/images/material-5.png]]
+### Lighting texture
+
+[[/images/shader-9.png]]
+
+### Normal texture
+
+[[/images/shader-10.png]]
+
+### Gloss texture
+
+[[/images/shader-11.png]]
 
 ### Two Sided attribute
 
 * Under the `Settings` section, check `Backface Culling` for single sided and uncheck for two sided (opposite of the checkbox in Previewer)
-
-### Using the color channel of an image
-
-When a separate `Image Texture` is added for the `Alpha` input, the shader will be set to use the alpha channel of the image.  To use the color channels instead, the connection will need to be adjusted.
-
-* Select the `Shading` tab
-* Drag from the `Color` dot to the `Alpha` dot
-
-[[/images/material-3.png]]
-
-### Configuring a draw mode
-
-If a draw mode will be used, the `Alpha` input should be configured to use the same texture as either the `Base Color` or `Emission` inputs (depending on if the material is affected by light).
-
-Under the `Settings` section, select the correct `Blend Mode`.  Use `Alpha Blend` for blended or `Alpha Clip` for chromakey.
-
-When also saving a .preview file, the draw mode will be set appropriately.  The setting should be adjusted in Previewer if a different draw mode is desired (filter or additive).
-
-[[/images/material-6.png]]
 
 ### Adding a second UV
 
 A second UV can be added from the `UV Maps` section of the `Object Data Properties`.  This is only used for detail or lighting textures.
 
 [[/images/material-4.png]]
-
-### Limitations
-
-The exporter currently doesn't support Lighting, Gloss, and Normal textures.
 
 ## Smoothing
 
