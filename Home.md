@@ -162,10 +162,6 @@ The `Normals` visualization tool in `Viewport Overlays` can assist with adjustin
 
 ## Export
 
-`Statistics` is a useful item to enable prior to exporting to help understand how the asset compares to the budget of a submission type.
-
-[[/images/export-1.png]]
-
 The model can be exported using the menu `File > Export > There Model (.model)`.
 
 In addition, an optional Previewer Settings file (.preview) can be saved with the material configuration.  Note that Previewer may require a refresh (F5) when loading this file to view the correct settings.
