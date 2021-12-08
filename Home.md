@@ -24,7 +24,7 @@ To install the exporter...
 
 There are many videos on YouTube for learning [how to use Blender](https://www.youtube.com/c/BlenderFoundation) and [how to design for There](https://www.youtube.com/playlist?list=PLx5tEe_GBaLiZw9lIj8oolVIMsqtfT8cR).
 
-The following are highlights specific to designing with Blender for There.  It was written using Blender 2.93.5.
+The following are highlights specific to designing with Blender for There.  It was written using [Blender 3.0.0](https://www.blender.org/download/releases/3-0/).
 
 ## Templates
 
