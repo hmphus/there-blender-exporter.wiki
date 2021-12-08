@@ -64,41 +64,63 @@ To view materials, be sure the `Viewport Shading` is set to `Material Preview` o
 
 The following describes how the material inputs correspond to the settings in Previewer using the `There BSDF` shader.
 
-Many settings can be set from the `Material Properties` panel, but the `Shader` tab is more comprehensive and provides the best experience.  It is worth the time to learn both.
+Many settings can be set from the `Material Properties` panel, but the `Shader` tab is more comprehensive and provides the best experience.
 
 ### Color texture with Affected by Light enabled
+
+The simplest configuration is using an `Image Texture` for the `Color` input.  This will be shaded using the world lighting.
 
 [[/images/shader-1.png]]
 
 ### Color texture with Affected by Light disabled
 
+To give the appearance of an illuminated object, connect an `Image Texture` to the `Emission` input.
+
 [[/images/shader-2.png]]
 
 ### Color texture with Blended draw mode
+
+To achieve a blended draw mode in There, the `Image Texture` that is connected to `Color` or `Emission` should also connected to the `Alpha` input.
+
+In addition, select `Alpha Blend` as the `Blend Mode` in the `Settings` panel.
 
 [[/images/shader-3.png]]
 
 ### Color texture with ChromaKey draw mode
 
+To achieve a chromakey draw mode in There, the `Image Texture` that is connected to `Color` or `Emission` should also connected to the `Alpha` input.
+
+In addition, select `Alpha Clip` as the `Blend Mode` in the `Settings` panel.
+
 [[/images/shader-4.png]]
 
 ### Opacity texture (separate)
+
+A separate `Image Texture` with the `Color` output connected to the `Alpha` input can be used as an opacity by selecting `Alpha Blend` as the `Blend Mode`.
 
 [[/images/shader-5.png]]
 
 ### Cutout texture (separate)
 
+A separate `Image Texture` with the `Color` output connected to the `Alpha` input can be used as a cutout by selecting `Alpha Clip` as the `Blend Mode`.
+
 [[/images/shader-6.png]]
 
 ### Emission texture
+
+A per-pixel emissive effect can be configured by connecting an additional `Image Texture` to the `Emission` input.
 
 [[/images/shader-7.png]]
 
 ### Detail texture
 
+An `Image Texture` connected to both the `Detail Color` and `Detail Alpha` inputs will overlay the `Color` image.  It should be configured with a `UV Map` set to a second UV channel (see the "Adding a second UV" section below).
+
 [[/images/shader-8.png]]
 
 ### Lighting texture
+
+An `Image Texture` connected to the `Lighting` input will apply baked lighting to the `Emission` image.  It should be configured with a `UV Map` set to a second UV channel (see the "Adding a second UV" section below).
 
 [[/images/shader-9.png]]
 
@@ -112,7 +134,7 @@ Many settings can be set from the `Material Properties` panel, but the `Shader` 
 
 ### Two Sided attribute
 
-* Under the `Settings` section, check `Backface Culling` for single sided and uncheck for two sided (opposite of the checkbox in Previewer)
+Under the `Settings` section, check `Backface Culling` for single sided and uncheck for two sided.  This is opposite of the checkbox in Previewer.
 
 ### Adding a second UV
 
