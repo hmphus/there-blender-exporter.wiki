@@ -20,7 +20,7 @@ To install the exporter...
 
 [[/images/install-1.png]]
 
-# Design
+# Usage
 
 There are many videos on YouTube for learning [how to use Blender](https://www.youtube.com/c/BlenderFoundation) and [how to design for There](https://www.youtube.com/playlist?list=PLx5tEe_GBaLiZw9lIj8oolVIMsqtfT8cR).
 
@@ -142,11 +142,13 @@ When using a normal image, the exporter will also include tangents and bitangent
 
 Under the `Settings` section, check `Backface Culling` for single sided and uncheck for two sided.  This is opposite of the checkbox in Previewer.
 
+[[/images/material-2.png]]
+
 ### Adding a second UV
 
 A second UV can be added from the `UV Maps` section of the `Object Data Properties`.  This is only used for detail or lighting textures.
 
-[[/images/material-4.png]]
+[[/images/material-3.png]]
 
 ## Smoothing
 
@@ -174,4 +176,4 @@ In addition, an optional Previewer Settings file (.preview) can be saved with th
 
 Any errors or warnings are displayed at the bottom of the window.  Use `Window > Toggle System Console` for additional details.
 
-[[/images/export-2.png]]
+[[/images/export-1.png]]
