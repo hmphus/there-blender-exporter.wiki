@@ -44,7 +44,7 @@ Only `Empty` and `Mesh` objects will be exported.  To assist with designing, `Li
 
 [[/images/empty-1.png]]
 
-For the root object, the `Location` and `Rotation` are ignored while the `Scale` should remain as 1.000.
+For the root object, the `Location` and `Rotation` are ignored while the `Scale` should remain as 1.
 
 ## Custom Properties
 
@@ -110,6 +110,8 @@ A separate `Image Texture` with the `Color` output connected to the `Alpha` inpu
 
 A per-pixel emissive effect can be configured by connecting an additional `Image Texture` to the `Emission` input.
 
+Note that this is a DX9 only feature.
+
 [![Image](/hmphus/there-blender-exporter/wiki/images/shader-7.png)](/hmphus/there-blender-exporter/wiki/images/shader-7.png)
 
 ### Detail texture
@@ -132,9 +134,21 @@ Tools such as [GIMP](https://docs.gimp.org/2.10/en/gimp-filter-normal-map.html),
 
 When using a normal image, the exporter will also include tangents and bitangents in the mesh.
 
+Note that this is a DX9 only feature.
+
 [![Image](/hmphus/there-blender-exporter/wiki/images/shader-10.png)](/hmphus/there-blender-exporter/wiki/images/shader-10.png)
 
 ### Gloss texture
+
+An `Image Texture` connected to the `Gloss Color` and `Gloss Alpha` inputs will influence the shininess and/or reflectivity of a surface.
+
+A low alpha value will produce specular highlights while a high alpha value will produce a reflection of the environment (specifically, the sky).
+
+In addition to the image are the `Specular Power` (0-511), `Specular`, and `Environment` properties.
+
+[Dan Samuel](http://synthetic-reality.com/history.htm) wrote some [useful information regarding glossy materials](https://www.there.com/blender/doc/blender_doc.html).  It was written for an older version of Blender (2017) and the COLLADA workflow, so the step-by-step does not apply.
+
+Note that this is a DX9 only feature and currently does not render in Blender.
 
 [![Image](/hmphus/there-blender-exporter/wiki/images/shader-11.png)](/hmphus/there-blender-exporter/wiki/images/shader-11.png)
 
@@ -177,3 +191,9 @@ In addition, an optional Previewer Settings file (.preview) can be saved with th
 Any errors or warnings are displayed at the bottom of the window.  Use `Window > Toggle System Console` for additional details.
 
 [[/images/export-1.png]]
+
+## Limitations
+
+* `Emission`, `Normal` and `Gloss` are [DirectX 9](https://en.wikipedia.org/wiki/DirectX#DirectX_9) (DX9) features only.
+* `Gloss` is not currently visible in Blender.  Use Previewer to view.
+* There seems to be a limitation to the number of mesh components in a model file.  As such, it is not possible to use `Normal` (which adds tangents and bitangents) along with vertex colors or a second UV.
