@@ -130,6 +130,8 @@ An `Image Texture` connected to the `Lighting` input will apply baked lighting t
 
 An `Image Texture` connected to the `Normal` input can be used to [fake bumps and dents](https://en.wikipedia.org/wiki/Normal_mapping) on the surface of an object without requiring additional vertices.
 
+For proper viewing, the `Color Space` should be set to `Non-Color`.
+
 Tools such as [GIMP](https://docs.gimp.org/2.10/en/gimp-filter-normal-map.html), [CrazyBump](http://www.crazybump.com/), and [AwesomeBump](https://github.com/kmkolasinski/AwesomeBump) can be used to create the normal images.
 
 When using a normal image, the exporter will also include tangents and bitangents in the mesh.
