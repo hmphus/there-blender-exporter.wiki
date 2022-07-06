@@ -140,6 +140,8 @@ Gmax and 3ds Max use Smoothing Groups to define different regions of smoothness.
 
 Blender uses a different approach.  With `Auto Smooth` enabled in the `Normals` section, faces can be shaded smoothly.
 
+To have full control over sharp edges, click "Add Custom Split Normals Data" if not already added.
+
 [[/images/normals-2.png]]
 
 `Edit Mode` can be used to adjust the smooth regions by selecting edges and using the menus `Edge > Mark Sharp` or `Edge > Clear Sharp`.  The sharp edges will appear light blue.
