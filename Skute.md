@@ -25,11 +25,72 @@ The skute templates includes all of the components required to create an exporta
 
 When exporting, `Light` and `Camera` objects and any numeric name suffixes (e.g., "Hair.005") will be ignored.
 
-[![Image](/hmphus/there-blender-exporter/wiki/images/skute-1.png)](/hmphus/there-blender-exporter/wiki/images/skute-1.png)
+Currently, each level of detail can contain only one `Mesh` object.
+
+[[/images/skute-1.png]]
 
 # Armature
+
+The `Armature` object provides the skeleton layout that is used by the There avatar and is named either "Female" or "Male" so the exporter can identify the gender.
+
+It is important not to change the layout or the `Rest Position` since that will be used by the exporter.
+
+The `Pose Position` can be used to get an idea how the result will look in-world.
+
+[[/images/skute-2.png]]
+
+Each `Mesh` object needs to contain an `Armature` modifier.  This is linked to the "Female" or "Male" `Armature` object and bound to `Vertex Groups`.
+
+[[/images/skute-3.png]]
+
 # Vertex Groups
+
+A `Vertex Group` can be added for each required bone.  See the `Armature` object for a list of names.  For a simple short hairstyle or hat, only "Head" is used.
+
+`Weight Paint` can be used to assign and weight the vertices to each bone.  Each vertex must be weighted to either 1 or 2 bones.
+
+[[/images/skute-4.png]]
+
 # Shape Keys
+
+`Shape Keys` are created to allow spa treatments.  Testing and tweaking these typically takes the most time, especially when combined together.
+
+| Item | Shape Keys | Levels |
+| --- | --- | --- |
+| Custom Hairstyle | Round, Square, Tall, Wedge, Pyramid, EyesApart | LOD0, LOD1 |
+
+[[/images/skute-5.png]]
+
 # Materials
+
+Skutes are always rendered single-sided, lit by the environment, opaque, and without any vertex coloring.
+
+As such, a simple `Diffuse BSDF` shader can be used.  `There BSDF` can also be used although most of the configuration will be ignored.
+
+The `Color` input is configured with a `Image Texture` for textured materials and a static color for feature colors.
+
+Only textured materials are required.
+
+| Item | Textured Material | Feature Color |
+| --- | --- | --- |
+| Custom Hairstyle | Hair | HairScrunchy, Eyebrow |
+
 # Export
-# Limitations
+
+The skute is exported by using the menu `File > Export > There Skute (.skute)`.
+
+In addition, an optional StyleMaker Settings file (.style) can be saved with the material configuration.
+
+Any errors or warnings are displayed at the bottom of the window.  Use `Window > Toggle System Console` for additional details.
+
+[[/images/export-2.png]]
+
+# Known Issues
+
+## StyleMaker
+* The HairScrunchy material is rendered with the wrong color.  It will be black once submitted.
+* Previewer's LOD visualization tools ("View LOD" and "Go to LOD") are missing in StyleMaker.
+* There is currently no way to view the phenomorphs (spa treatments).
+
+## I'm There (iOS/iPadOS/macOS)
+* Textures are clamped rather than repeating.

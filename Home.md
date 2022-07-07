@@ -39,4 +39,4 @@ In addition, the [Developer Tool](https://www.hmph.us/there/developer/) can be u
 Depending on the type of design, one of the following formats will be used:
 
 * [[Model]] - The traditional format for builder items which includes decorations, vehicles, and props.
-* [[Skute]] - A format for avatar assets which can be deformed by skeleton animations and spa controlled blend shapes.
+* [[Skute]] - A format for avatar assets which can be deformed by skeleton animations and spa controlled phenomorphs.

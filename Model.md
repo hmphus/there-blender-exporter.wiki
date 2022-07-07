@@ -140,7 +140,7 @@ Gmax and 3ds Max use Smoothing Groups to define different regions of smoothness.
 
 Blender uses a different approach.  With `Auto Smooth` enabled in the `Normals` section, faces can be shaded smoothly.
 
-To have full control over sharp edges, click "Add Custom Split Normals Data" if not already added.
+To have full control over sharp edges, click `Add Custom Split Normals Data` if not already added.
 
 [[/images/normals-2.png]]
 
@@ -156,7 +156,7 @@ The `Normals` visualization tool in `Viewport Overlays` can assist with adjustin
 
 # Export
 
-The model can be exported using the menu `File > Export > There Model (.model)`.
+The model is exported by using the menu `File > Export > There Model (.model)`.
 
 In addition, an optional Previewer Settings file (.preview) can be saved with the material configuration.  Note that Previewer may require a refresh (F5) when loading this file to view the correct settings.
 
