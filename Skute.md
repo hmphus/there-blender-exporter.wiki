@@ -67,13 +67,33 @@ Skutes are always rendered single-sided, lit by the environment, opaque, and wit
 
 As such, a simple `Diffuse BSDF` shader can be used.  `There BSDF` can also be used although most of the configuration will be ignored.
 
-The `Color` input is configured with a `Image Texture` for textured materials and a static color for feature colors.
+## Textured Materials
 
-Only textured materials are required.
+The `Color` input is configured with an `Image Texture`.  Textured materials are required for export and submission.
 
-| Item | Textured Material | Feature Color |
-| --- | --- | --- |
-| Custom Hairstyle | Hair | HairScrunchy, Eyebrow |
+| Item | Textured Material |
+| --- | --- |
+| Custom Hairstyle | Hair |
+
+## Feature Colors
+
+The `Color` input is configured with a static color.  Feature colors are optional.
+
+| Feature Color | Color |
+| --- | --- |
+| HairScrunchy | #000000 |
+| Eyebrow | Configurable by Eyebrow Color products |
+| EyeShadow | Configurable by Skin Color setting |
+| Mascara | Configurable by Skin Color setting |
+| UpperLip | Configurable by Lip Color products |
+| LowerLip | Configurable by Lip Color products |
+| Teeth | #EDEBE2 |
+| Tongue | #D5857A |
+| InnerMouth | #BC7147 |
+| FleshBlushing | Configurable by Skin Color setting and modified by 'blush emote |
+| FleshShadedBlushing | Configurable by Skin Color setting and modified by 'blush emote |
+| Flesh | Configurable by Skin Color setting |
+| FleshShaded | Configurable by Skin Color setting |
 
 # Export
 
@@ -91,6 +111,3 @@ Any errors or warnings are displayed at the bottom of the window.  Use `Window >
 * The HairScrunchy material is rendered with the wrong color.  It will be black once submitted.
 * Previewer's LOD visualization tools ("View LOD" and "Go to LOD") are missing in StyleMaker.
 * There is currently no way to view the phenomorphs (spa treatments).
-
-## I'm There (iOS/iPadOS/macOS)
-* Textures are clamped rather than repeating.
