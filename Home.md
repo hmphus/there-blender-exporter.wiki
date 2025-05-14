@@ -26,8 +26,6 @@ There are many videos on YouTube for learning [how to use Blender](https://www.y
 
 The following are highlights specific to designing with Blender for There.  It was written using [Blender 3.1.0](https://www.blender.org/download/releases/3-1/).
 
-:warning: It was discovered that vertex shading does not work correctly with later versions of Blender.
-
 ## Templates
 
 As a starting point for designing, download the updated [There Builder Templates](https://www.hmph.us/there/downloads/templates/) which contain files in Blender's native format.
