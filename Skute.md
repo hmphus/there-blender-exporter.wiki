@@ -29,7 +29,7 @@ To avoid performance issues and/or crashes, specs have been created based on exi
 | Men's Custom Earrings HiRes | 256 x 256 | 0.7 | 1.2 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
 
 > [!WARNING]
-> Glasses and earrings cannot be submitted to There at this time.
+> Custom glasses and earrings cannot be submitted to There at this time.
 
 # Scene Graph
 
@@ -100,7 +100,7 @@ The `Color` input is configured with an `Image Texture`.  Textured materials are
 | Custom Earrings | Earrings |
 
 > [!WARNING]
-> Glasses and earrings cannot be submitted to There at this time.
+> Custom glasses and earrings cannot be submitted to There at this time.
 
 ## Feature Colors
 
