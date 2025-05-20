@@ -15,18 +15,18 @@ Since new skutes weren't expected to be developed at that time, specs weren't ad
 
 To avoid performance issues and/or crashes, specs have been created based on existing assets.
 
-| Item | Resolution | Pixels | Transtone | Category | Width | Height | Depth | LOD0 Vs/Ps/D | LOD1 Vs/Ps/D | LOD2 Vs/Ps/D |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Women's Custom Hairstyle HiRes | 256 x 256 | 65,536 | No | Hairstyle | 0.7 | 0.95 | 0.7 | 600/1100/15.0 | 450/800/100.0 | 250/450/1000.0 |
-| Women's Custom Glasses | 64 x 64 | 4,096 | No | Glasses | 0.7 | 0.95 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
-| Women's Custom Glasses HiRes | 256 x 256 | 65,536 | No | Glasses | 0.7 | 0.95 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
-| Women's Custom Earrings | 64 x 64 | 4,096 | No | Earrings | 0.7 | 0.95 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
-| Women's Custom Earrings HiRes | 256 x 256 | 65,536 | No | Earrings | 0.7 | 0.95 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
-| Men's Custom Hairstyle HiRes | 256 x 256 | 65,536 | No | Hairstyle | 0.7 | 1.2 | 0.7 | 600/1100/15.0 | 450/800/100.0 | 250/450/1000.0 |
-| Men's Custom Glasses | 64 x 64 | 4,096 | No | Glasses | 0.7 | 1.2 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
-| Men's Custom Glasses HiRes | 256 x 256 | 65,536 | No | Glasses | 0.7 | 1.2 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
-| Men's Custom Earrings | 64 x 64 | 4,096 | No | Earrings | 0.7 | 1.2 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
-| Men's Custom Earrings HiRes | 256 x 256 | 65,536 | No | Earrings | 0.7 | 1.2 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
+| Item | Resolution | Width | Height | Depth | LOD0 Vs/Ps/D | LOD1 Vs/Ps/D | LOD2 Vs/Ps/D |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Women's Custom Hairstyle HiRes | 256 x 256 | 0.7 | 0.95 | 0.7 | 600/1100/15.0 | 450/800/100.0 | 250/450/1000.0 |
+| Women's Custom Glasses | 64 x 64 | 0.7 | 0.95 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
+| Women's Custom Glasses HiRes | 256 x 256 | 0.7 | 0.95 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
+| Women's Custom Earrings | 64 x 64 | 0.7 | 0.95 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
+| Women's Custom Earrings HiRes | 256 x 256 | 0.7 | 0.95 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
+| Men's Custom Hairstyle HiRes | 256 x 256 | 0.7 | 1.2 | 0.7 | 600/1100/15.0 | 450/800/100.0 | 250/450/1000.0 |
+| Men's Custom Glasses | 64 x 64 | 0.7 | 1.2 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
+| Men's Custom Glasses HiRes | 256 x 256 | 0.7 | 1.2 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
+| Men's Custom Earrings | 64 x 64 | 0.7 | 1.2 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
+| Men's Custom Earrings HiRes | 256 x 256 | 0.7 | 1.2 | 0.7 | 450/800/15.0 | 250/500/100.0 | 200/300/1000.0 |
 
 > [!WARNING]
 > Glasses and earrings cannot be submitted to There at this time.
