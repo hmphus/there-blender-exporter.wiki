@@ -61,6 +61,9 @@ A `Vertex Group` can be added for each required bone.  See the `Armature` object
 
 `Weight Paint` can be used to assign and weight the vertices to each bone.  Each vertex must be weighted to either 1 or 2 bones.
 
+> [!NOTE]
+> Glasses and earrings must be fully weighted to the "Head" bone.
+
 [[/images/skute-4.png]]
 
 # Shape Keys
