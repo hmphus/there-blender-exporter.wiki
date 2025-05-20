@@ -154,6 +154,17 @@ The `Normals` visualization tool in `Viewport Overlays` can assist with adjustin
 
 [Blender's documentation](https://docs.blender.org/manual/en/2.80/modeling/meshes/editing/normals.html) contains more information about this subject, as there are many methods for shading an object.
 
+# Panels
+
+## Statistics
+
+From the `Viewport Overlays` panel, statistics can be enabled to assist with keeping the model within the render budget.
+
+> [!NOTE]
+> The statistics will only display when in `Object Mode`.
+
+[[/images/stats-1.png]]
+
 # Export
 
 The model is exported by using the menu `File > Export > There Model (.model)`.
